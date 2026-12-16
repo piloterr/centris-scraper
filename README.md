@@ -15,8 +15,8 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Centris Property API](#centris-property-api) | `/v2/centris/property` | 1 | Read one Centris property from its URL or listing id. You get price, address, rooms, and the broker. |
-| [Centris Search API](#centris-search-api) | `/v2/centris/search` | 1 | Search Centris listings by city or by a full results URL. Use the English or French path. Page through properties for sale. |
+| [Centris Property API](#centris-property-api) | `/v2/centris/property` | 100 | Read one Centris property from its URL or listing id. You get price, address, rooms, and the broker. |
+| [Centris Search API](#centris-search-api) | `/v2/centris/search` | 100 | Search Centris listings by city or by a full results URL. Use the English or French path. Page through properties for sale. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Centris property from its URL or listing id. You get price, address, rooms, and the broker.
 
-`GET | POST https://api.piloterr.com/v2/centris/property` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/centris/property` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -279,7 +279,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Centris listings by city or by a full results URL. Use the English or French path. Page through properties for sale.
 
-`GET | POST https://api.piloterr.com/v2/centris/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/centris/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -473,7 +473,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/centris/property` **1**, `/v2/centris/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/centris/property` **100**, `/v2/centris/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Centris API return?
 
